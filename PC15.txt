@@ -1,0 +1,3 @@
+this is my notes file.
+i will test the uppercase converter.
+chapter four is loops and files.
